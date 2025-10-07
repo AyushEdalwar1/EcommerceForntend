@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/EcommerceForntend/static/css/main.76791c4b.css",
+    "main.js": "/EcommerceForntend/static/js/main.bd67c746.js",
+    "index.html": "/EcommerceForntend/index.html",
+    "main.76791c4b.css.map": "/EcommerceForntend/static/css/main.76791c4b.css.map",
+    "main.bd67c746.js.map": "/EcommerceForntend/static/js/main.bd67c746.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.76791c4b.css",
+    "static/js/main.bd67c746.js"
+  ]
+}
